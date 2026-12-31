@@ -51,18 +51,20 @@ Logged-in users have a cart that is saved in the database, so it is still there 
 2. Open `capstone-api-starter` in IntelliJ.
 3. In the run configuration for `ECommerceApplication`, add the environment variable `DB_PASSWORD` set to your MySQL password (this keeps your password out of the code).
 4. Run `ECommerceApplication`. The API starts at `http://localhost:8080`.
-5. Open `capstone-client-grocerystore/index.html` in a browser to use the website.
+5. Open the `capstone-client-grocerystore` folder in IntelliJ, open `index.html`, and click the green Run button. IntelliJ serves the site at `http://localhost:63342` (double-clicking the file does not work, because the browser blocks the page templates from loading).
 6. To test the API, import `capstone-insomnia-collection.yaml` into Insomnia and run the **0 - Setup** requests first.
 
 ## Screenshots
 
-### Home page
+### Home page (products loaded from the API)
 ![Home page](images/home.png)
 
-### Shopping cart
+### Shopping cart (GET /cart in Insomnia)
+The same product was added twice, so its quantity is 2.
+
 ![Shopping cart](images/cart.png)
 
-### Testing the API in Insomnia
+### Testing the categories endpoint in Insomnia
 ![Insomnia](images/insomnia.png)
 
 ## Interesting Code
