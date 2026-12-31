@@ -27,7 +27,6 @@ public class ProductService
                        .filter(p -> minPrice == null || p.getPrice().compareTo(minPrice) >= 0)
                        .filter(p -> maxPrice == null || p.getPrice().compareTo(maxPrice) <= 0)
                        .filter(p -> subCategory == null || subCategory.equalsIgnoreCase(p.getSubCategory()))
-                       .filter(Product::isFeatured)
                        .toList();
     }
 
@@ -54,6 +53,7 @@ public class ProductService
         existing.setPrice(product.getPrice());
         existing.setCategoryId(product.getCategoryId());
         existing.setDescription(product.getDescription());
+        existing.setStock(product.getStock());
         existing.setSubCategory(product.getSubCategory());
         existing.setFeatured(product.isFeatured());
         existing.setImageUrl(product.getImageUrl());
